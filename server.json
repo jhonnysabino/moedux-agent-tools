@@ -1,19 +1,21 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.jhonnysabino/moedux",
-  "title": "Moedux — Brazilian Personal Finance & Salary Calculator",
-  "description": "Brazilian pay: when your salary runs out, net pay, FGTS, INSS. Free, no signup.",
+  "title": "Moedux — Brazilian Personal Finance & Payroll (pt-BR)",
+  "description": "BR personal finance: Red Sea date, 12-month projection, 21 payroll calculators. Free.",
   "websiteUrl": "https://www.moedux.com/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=agent-tools",
   "repository": {
     "url": "https://github.com/jhonnysabino/moedux-agent-tools",
     "source": "github"
   },
-  "version": "1.15.0",
+  "version": "1.16.0",
   "icons": [
     {
       "src": "https://www.moedux.com/static/icon-512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [
