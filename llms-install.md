@@ -65,6 +65,7 @@ Every tool takes plain numbers in Brazilian reais and answers in Portuguese.
 | `calcular_decimo_terceiro` | 13th salary gross, 1st and 2nd installments after INSS and IR, and the legal payment window (1st by November 30, 2nd by December 20) |
 | `calcular_inss` | INSS discount, effective rate and salary after the discount |
 | `calcular_pis_pasep` | PIS/PASEP allowance and eligibility |
+| `calcular_custo_mei` | MEI cost: fixed 2026 DAS, net income and the R$ 81.000 ceiling |
 | `calcular_horas_extras` | Hour value, 50%/100% overtime and the DSR |
 | `calcular_reserva_emergencia` | Emergency-fund target and time to reach it |
 | `calcular_quanto_guardar_por_mes` | Monthly contribution needed to hit a goal |
