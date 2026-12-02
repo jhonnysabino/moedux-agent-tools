@@ -76,6 +76,12 @@ curl -fsSL https://www.moedux.com/static/cli-install.sh | sh
 
 O binário aceita `diagnosis`, `transactions list|add|edit|remove`, `networth` e `scenarios compare|apply`. A especificação em `openapi.json` é a fonte canônica quando houver divergência.
 
+## Skill das calculadoras (MCP, sem chave)
+
+[`SKILL.md`](https://www.moedux.com/static/skills/moedux-financas-br/SKILL.md) ensina um agente a responder perguntas de dinheiro do brasileiro com as 24 calculadoras públicas do servidor MCP `https://www.moedux.com/mcp` — rescisão, FGTS, 13º, férias, INSS, IRPF, seguro-desemprego, PIS/PASEP, salário líquido, horas extras, MEI, financiamento, empréstimo, consórcio, reserva, meta, gasto diário, rendimento, dívidas, cartão e Mar Vermelho. Não pede conta, API Key nem instalação.
+
+O arquivo pronto para marketplaces de skills (Agensi, skills.sh, Claude Code, Cursor, Codex, Hermes) está no release: [moedux-financas-br.zip](https://github.com/jhonnysabino/moedux-agent-tools/releases/download/skill-v1.0.0/moedux-financas-br.zip).
+
 ## Começando sem cartão
 
 O cadastro cria 14 dias de teste gratuito, sem cartão: https://www.moedux.com/app/login?utm_source=github&utm_medium=repo&utm_campaign=agent-tools
