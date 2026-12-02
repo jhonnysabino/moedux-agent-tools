@@ -80,7 +80,15 @@ O binário aceita `diagnosis`, `transactions list|add|edit|remove`, `networth` e
 
 [`SKILL.md`](https://www.moedux.com/static/skills/moedux-financas-br/SKILL.md) ensina um agente a responder perguntas de dinheiro do brasileiro com as 24 calculadoras públicas do servidor MCP `https://www.moedux.com/mcp` — rescisão, FGTS, 13º, férias, INSS, IRPF, seguro-desemprego, PIS/PASEP, salário líquido, horas extras, MEI, financiamento, empréstimo, consórcio, reserva, meta, gasto diário, rendimento, dívidas, cartão e Mar Vermelho. Não pede conta, API Key nem instalação.
 
-O arquivo pronto para marketplaces de skills (Agensi, skills.sh, Claude Code, Cursor, Codex, Hermes) está no release: [moedux-financas-br.zip](https://github.com/jhonnysabino/moedux-agent-tools/releases/download/skill-v1.0.0/moedux-financas-br.zip).
+Instalação em uma linha, no formato aberto de skills (Claude Code, Codex, Cursor, Gemini CLI, Hermes e compatíveis):
+
+```sh
+npx skills add jhonnysabino/moedux-financas-br
+```
+
+Repositório próprio da skill: https://github.com/jhonnysabino/moedux-financas-br — é o pacote que vai para marketplaces (Agensi, skills.sh) sem repackaging.
+
+O arquivo pronto para marketplaces de skills está no release: [moedux-financas-br.zip](https://github.com/jhonnysabino/moedux-agent-tools/releases/download/skill-v1.0.0/moedux-financas-br.zip).
 
 ## Começando sem cartão
 
