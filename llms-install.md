@@ -78,6 +78,7 @@ Every tool takes plain numbers in Brazilian reais and answers in Portuguese.
 | `calcular_quanto_rende_por_mes` | Monthly and 12-month yield on savings, CDI, Tesouro Selic, CDB or LCI/LCA, with the November/2026 reference rate or a custom monthly rate, and the IR treatment |
 | `calcular_quitar_dividas` | Months until a debt is paid off, total paid, interest and the minimum payment that makes the balance fall |
 | `calcular_pagar_minimo_cartao` | The cost of paying only the card minimum for 12 months: total paid, interest, remaining balance and time to halve it |
+| `calcular_juros_compostos` | Compound growth from an initial amount plus monthly contributions: final balance, total invested, interest and the month the balance reaches R$ 1 million |
 
 ## 4. Notes for the agent
 

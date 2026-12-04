@@ -44,6 +44,7 @@ Ferramentas disponíveis:
 - `calcular_quanto_rende_por_mes` — quanto um valor rende por mês e em 12 meses na poupança, no CDI, no Tesouro Selic, em CDB ou em LCI/LCA, com a taxa de referência de novembro de 2026 ou a taxa mensal informada, e o tratamento de IR.
 - `calcular_quitar_dividas` — em quantos meses a dívida acaba com o saldo, os juros ao mês e a parcela informada, com o total pago, os juros e a parcela mínima que faz o saldo cair.
 - `calcular_pagar_minimo_cartao` — quanto custa pagar o mínimo do cartão em 12 meses: total pago, juros, saldo restante e em quanto tempo o saldo cai pela metade, com a taxa média do rotativo do Banco Central.
+- `calcular_juros_compostos` — quanto o dinheiro vira com valor inicial, aporte mensal, taxa e prazo: valor final, total investido, juros e o mês em que o saldo chega a R$ 1 milhão.
 
 Exemplo de configuração para um cliente MCP:
 

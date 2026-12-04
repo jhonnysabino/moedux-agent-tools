@@ -98,6 +98,7 @@ curl -s https://www.moedux.com/mcp \
 | `calcular_quanto_rende_por_mes` | Quanto um valor rende por mês e em 12 meses | `valor`; `tipo`: `poupanca`, `cdi`, `tesouro-selic`, `cdb` ou `lci-lca`; `taxa_mensal` |
 | `calcular_quitar_dividas` | Em quantos meses a dívida acaba e quanto custa | `saldo`, `juros_mensal`, `parcela` |
 | `calcular_pagar_minimo_cartao` | Quanto custa pagar o mínimo do cartão | `fatura`; `taxa_mensal` |
+| `calcular_juros_compostos` | Quanto o dinheiro vira e em que mês chega a R$ 1 milhão | `inicial`; `aporte`; `taxa`; `taxa_base`; `anos` |
 
 ## Exemplos calculados pelas ferramentas
 
