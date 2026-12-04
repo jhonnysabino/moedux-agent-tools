@@ -27,7 +27,7 @@ Open **MCP Servers → Configure MCP Servers** and merge this entry into the
 ```
 
 Then click **Done** / reconnect. The server reports `serverInfo.name = "moedux"`
-and exposes 26 tools; the version it reports in the `initialize` handshake is the
+and exposes 27 tools; the version it reports in the `initialize` handshake is the
 same one published in the registry listing (`server.json`), so a stale copy is
 visible immediately.
 
@@ -64,6 +64,7 @@ Every tool takes plain numbers in Brazilian reais and answers in Portuguese.
 | `calcular_saque_aniversario_fgts` | FGTS birthday-withdrawal value, remaining balance and effective rate |
 | `calcular_decimo_terceiro` | 13th salary gross, 1st and 2nd installments after INSS and IR, and the legal payment window (1st by November 30, 2nd by December 20) |
 | `calcular_inss` | INSS discount, effective rate and salary after the discount |
+| `calcular_inss_autonomo` | Self-employed INSS: 20% of the chosen base (R$ 324.20 to R$ 1,695.11) or 11% of the minimum wage (R$ 178.31) in the simplified plan |
 | `calcular_pis_pasep` | PIS/PASEP allowance and eligibility |
 | `calcular_custo_mei` | MEI cost: fixed 2026 DAS, net income and the R$ 81.000 ceiling |
 | `calcular_horas_extras` | Hour value, 50%/100% overtime and the DSR |
