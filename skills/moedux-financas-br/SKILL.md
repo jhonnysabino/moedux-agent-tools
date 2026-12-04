@@ -96,6 +96,7 @@ curl -s https://www.moedux.com/mcp \
 | `simular_consorcio` | Parcela do consórcio contra o financiamento | `credito`, `parcelas`; `lance`, `taxa_admin` |
 | `dividir_contas_casal` | Quanto cada um paga das contas comuns | `renda_a`, `renda_b`, `contas_comuns` |
 | `calcular_quanto_rende_por_mes` | Quanto um valor rende por mês e em 12 meses | `valor`; `tipo`: `poupanca`, `cdi`, `tesouro-selic`, `cdb` ou `lci-lca`; `taxa_mensal` |
+| `calcular_poupanca_ou_cdb` | Poupança ou CDB: a taxa do CDI em que o CDB ganha depois do IR | `valor`; `percent_cdi`, `meses` |
 | `calcular_quitar_dividas` | Em quantos meses a dívida acaba e quanto custa | `saldo`, `juros_mensal`, `parcela` |
 | `calcular_pagar_minimo_cartao` | Quanto custa pagar o mínimo do cartão | `fatura`; `taxa_mensal` |
 | `calcular_juros_compostos` | Quanto o dinheiro vira e em que mês chega a R$ 1 milhão | `inicial`; `aporte`; `taxa`; `taxa_base`; `anos` |

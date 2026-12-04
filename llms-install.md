@@ -27,7 +27,7 @@ Open **MCP Servers → Configure MCP Servers** and merge this entry into the
 ```
 
 Then click **Done** / reconnect. The server reports `serverInfo.name = "moedux"`
-and exposes 23 tools; the version it reports in the `initialize` handshake is the
+and exposes 26 tools; the version it reports in the `initialize` handshake is the
 same one published in the registry listing (`server.json`), so a stale copy is
 visible immediately.
 
@@ -76,6 +76,7 @@ Every tool takes plain numbers in Brazilian reais and answers in Portuguese.
 | `simular_consorcio` | Consortium installment, administration fee and comparison with financing |
 | `dividir_contas_casal` | Proportional split of the couple's shared bills, the 50/50 alternative and each method's share of each income |
 | `calcular_quanto_rende_por_mes` | Monthly and 12-month yield on savings, CDI, Tesouro Selic, CDB or LCI/LCA, with the November/2026 reference rate or a custom monthly rate, and the IR treatment |
+| `calcular_poupanca_ou_cdb` | Whether savings or a CDB wins: the CDI rate at which the CDB beats savings after income tax (80.9% at 6 months, 78.3% at 12, 76.0% at 2 years, 73.7% at 5), and the comparison for the informed amount with the term's IR |
 | `calcular_quitar_dividas` | Months until a debt is paid off, total paid, interest and the minimum payment that makes the balance fall |
 | `calcular_pagar_minimo_cartao` | The cost of paying only the card minimum for 12 months: total paid, interest, remaining balance and time to halve it |
 | `calcular_juros_compostos` | Compound growth from an initial amount plus monthly contributions: final balance, total invested, interest and the month the balance reaches R$ 1 million |

@@ -9,7 +9,7 @@ Este repositório reúne os artefatos que um agente de IA precisa para usar o Mo
 O Moedux publica um servidor MCP remoto (Streamable HTTP) no **Registro Oficial de MCP**, sem cadastro nem chave de API:
 
 - Endpoint: `https://www.moedux.com/mcp`
-- Registro: `io.github.jhonnysabino/moedux@1.17.0` — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.jhonnysabino%2Fmoedux/versions/1.17.0
+- Registro: `io.github.jhonnysabino/moedux@1.19.0` — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.jhonnysabino%2Fmoedux/versions/1.19.0
 - Server Card SEP-1649: https://www.moedux.com/.well-known/mcp.json
 - Conector Glama (qualidade das ferramentas): https://glama.ai/mcp/connectors/io.github.jhonnysabino/moedux
 - Lista de servidores MCP remotos, categoria Finance: https://github.com/punkpeye/awesome-remote-mcp-servers/pull/5498
@@ -42,6 +42,7 @@ Ferramentas disponíveis:
 - `simular_consorcio` — parcela média do consórcio, custo da taxa de administração e economia em relação a um financiamento de mesmo valor e prazo.
 - `dividir_contas_casal` — quanto cada um paga nas contas comuns do casal: divisão proporcional à renda, o 50/50 para comparar e o peso de cada método na renda de cada pessoa.
 - `calcular_quanto_rende_por_mes` — quanto um valor rende por mês e em 12 meses na poupança, no CDI, no Tesouro Selic, em CDB ou em LCI/LCA, com a taxa de referência de novembro de 2026 ou a taxa mensal informada, e o tratamento de IR.
+- `calcular_poupanca_ou_cdb` — se vale mais poupança ou CDB: a taxa do CDI em que o CDB ganha da poupança depois do Imposto de Renda (80,9% aos 6 meses, 78,3% aos 12, 76,0% aos 2 anos e 73,7% aos 5) e a comparação do valor informado, com o IR do prazo descontado.
 - `calcular_quitar_dividas` — em quantos meses a dívida acaba com o saldo, os juros ao mês e a parcela informada, com o total pago, os juros e a parcela mínima que faz o saldo cair.
 - `calcular_pagar_minimo_cartao` — quanto custa pagar o mínimo do cartão em 12 meses: total pago, juros, saldo restante e em quanto tempo o saldo cai pela metade, com a taxa média do rotativo do Banco Central.
 - `calcular_juros_compostos` — quanto o dinheiro vira com valor inicial, aporte mensal, taxa e prazo: valor final, total investido, juros e o mês em que o saldo chega a R$ 1 milhão.
