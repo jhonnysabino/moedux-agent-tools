@@ -9,7 +9,7 @@ Este repositório reúne os artefatos que um agente de IA precisa para usar o Mo
 O Moedux publica um servidor MCP remoto (Streamable HTTP) no **Registro Oficial de MCP**, sem cadastro nem chave de API:
 
 - Endpoint: `https://www.moedux.com/mcp`
-- Registro: `io.github.jhonnysabino/moedux@1.26.0` — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.jhonnysabino%2Fmoedux/versions/1.26.0
+- Registro: `io.github.jhonnysabino/moedux@1.28.0` — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.jhonnysabino%2Fmoedux/versions/1.28.0
 - Server Card SEP-1649: https://www.moedux.com/.well-known/mcp.json
 - Conector Glama (qualidade das ferramentas): https://glama.ai/mcp/connectors/io.github.jhonnysabino/moedux
 - Lista de servidores MCP remotos, categoria Finance: https://github.com/punkpeye/awesome-remote-mcp-servers/pull/5498
@@ -26,6 +26,7 @@ Ferramentas disponíveis:
 - `calcular_seguro_desemprego` — quantas parcelas e o valor de cada parcela do seguro-desemprego.
 - `calcular_salario_liquido` — quanto cai na conta: salário líquido com INSS e IRRF de 2026 separados.
 - `calcular_salario_bruto_para_liquido` — o caminho inverso: quanto pedir de bruto para receber um valor líquido desejado, com INSS e IRRF de 2026.
+- `calcular_consignado_clt` — margem consignável de 35% da remuneração disponível, o valor máximo que ela libera, a parcela, o total pago e o efeito no orçamento.
 - `calcular_ferias` — quanto recebo de férias: dias gozados + 1/3, INSS e IRRF, e o abono de 10 dias isento (se vale vender).
 - `calcular_fgts` — quanto tenho de FGTS: 8% do salário bruto por mês trabalhado.
 - `calcular_saque_aniversario_fgts` — valor do saque-aniversário, saldo restante e alíquota efetiva.

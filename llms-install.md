@@ -27,7 +27,7 @@ Open **MCP Servers → Configure MCP Servers** and merge this entry into the
 ```
 
 Then click **Done** / reconnect. The server reports `serverInfo.name = "moedux"`
-and exposes 34 tools; the version it reports in the `initialize` handshake is the
+and exposes 35 tools; the version it reports in the `initialize` handshake is the
 same one published in the registry listing (`server.json`), so a stale copy is
 visible immediately.
 
