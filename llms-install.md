@@ -27,7 +27,7 @@ Open **MCP Servers → Configure MCP Servers** and merge this entry into the
 ```
 
 Then click **Done** / reconnect. The server reports `serverInfo.name = "moedux"`
-and exposes 27 tools; the version it reports in the `initialize` handshake is the
+and exposes 28 tools; the version it reports in the `initialize` handshake is the
 same one published in the registry listing (`server.json`), so a stale copy is
 visible immediately.
 
@@ -73,6 +73,7 @@ Every tool takes plain numbers in Brazilian reais and answers in Portuguese.
 | `simular_emprestimo_pessoal` | Price-table installment, total paid, interest and CET |
 | `calcular_quanto_posso_gastar_por_dia` | Daily spending ceiling from income, fixed bills and savings goal |
 | `calcular_financiamento` | Price-table installment, total, interest and minimum income |
+| `calcular_financiamento_veiculo` | Car/motorcycle loan installment: vehicle price, down payment, term in months and monthly rate, with total, interest, minimum income and the no-down-payment scenario |
 | `calcular_irpf` | Payroll income tax (2026 table, Lei 15.270/2025 reduction) and net salary |
 | `simular_consorcio` | Consortium installment, administration fee and comparison with financing |
 | `dividir_contas_casal` | Proportional split of the couple's shared bills, the 50/50 alternative and each method's share of each income |
