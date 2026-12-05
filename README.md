@@ -9,7 +9,7 @@ Este repositório reúne os artefatos que um agente de IA precisa para usar o Mo
 O Moedux publica um servidor MCP remoto (Streamable HTTP) no **Registro Oficial de MCP**, sem cadastro nem chave de API:
 
 - Endpoint: `https://www.moedux.com/mcp`
-- Registro: `io.github.jhonnysabino/moedux@1.28.0` — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.jhonnysabino%2Fmoedux/versions/1.28.0
+- Registro: `io.github.jhonnysabino/moedux@1.29.0` — https://registry.modelcontextprotocol.io/v0.1/servers/io.github.jhonnysabino%2Fmoedux/versions/1.29.0
 - Server Card SEP-1649: https://www.moedux.com/.well-known/mcp.json
 - Conector Glama (qualidade das ferramentas): https://glama.ai/mcp/connectors/io.github.jhonnysabino/moedux
 - Lista de servidores MCP remotos, categoria Finance: https://github.com/punkpeye/awesome-remote-mcp-servers/pull/5498
@@ -55,6 +55,7 @@ Ferramentas disponíveis:
 - `calcular_banco_de_horas` — quanto vale o saldo do banco de horas em reais pelo divisor 220 até 15/12/2026 e 210 a partir de 16/12/2026, inclusive saldo negativo.
 - `calcular_custo_carro` — custo mensal real de manter um carro, separando o que sai da conta (combustível, seguro, IPVA e manutenção) do custo total com depreciação.
 - `calcular_alugar_ou_comprar_carro` — compara alugar e comprar o mesmo carro no mesmo horizonte, com a entrada, a parcela, os custos anuais e a depreciação de um lado e o aluguel do outro, descontando do carro a dívida que ainda resta.
+- `calcular_custo_filho` — custo mensal e total até os 18 anos de criar um filho por fase, escola e plano de saúde, com a reserva de 6 meses e o link da calculadora.
 
 Exemplo de configuração para um cliente MCP:
 
