@@ -25,6 +25,7 @@ Ferramentas disponíveis:
 - `calcular_rescisao` — quanto recebo de rescisão: total e quebra por verba (saldo, 13º, férias, aviso, multa do FGTS).
 - `calcular_seguro_desemprego` — quantas parcelas e o valor de cada parcela do seguro-desemprego.
 - `calcular_salario_liquido` — quanto cai na conta: salário líquido com INSS e IRRF de 2026 separados.
+- `calcular_salario_bruto_para_liquido` — o caminho inverso: quanto pedir de bruto para receber um valor líquido desejado, com INSS e IRRF de 2026.
 - `calcular_ferias` — quanto recebo de férias: dias gozados + 1/3, INSS e IRRF, e o abono de 10 dias isento (se vale vender).
 - `calcular_fgts` — quanto tenho de FGTS: 8% do salário bruto por mês trabalhado.
 - `calcular_saque_aniversario_fgts` — valor do saque-aniversário, saldo restante e alíquota efetiva.

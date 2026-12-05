@@ -27,7 +27,7 @@ Open **MCP Servers → Configure MCP Servers** and merge this entry into the
 ```
 
 Then click **Done** / reconnect. The server reports `serverInfo.name = "moedux"`
-and exposes 28 tools; the version it reports in the `initialize` handshake is the
+and exposes 34 tools; the version it reports in the `initialize` handshake is the
 same one published in the registry listing (`server.json`), so a stale copy is
 visible immediately.
 
@@ -59,6 +59,10 @@ Every tool takes plain numbers in Brazilian reais and answers in Portuguese.
 | `calcular_rescisao` | Severance total and per-line breakdown (salary balance, 13th, vacation, notice, FGTS fine) |
 | `calcular_seguro_desemprego` | Number and value of unemployment-insurance installments |
 | `calcular_salario_liquido` | Net salary after INSS and 2026 income tax |
+| `calcular_salario_bruto_para_liquido` | Gross salary needed to take home a desired net amount, with INSS and 2026 income tax |
+| `calcular_adicional_noturno` | Night-shift premium with the reduced urban hour (52m30s), 20% urban or 25% rural |
+| `calcular_banco_de_horas` | Value of an hour-bank balance at the current divisor (220 until 15/12/2026, 210 from 16/12/2026), including a negative balance |
+| `calcular_vale_transporte` | Payroll transportation-voucher discount (up to 6%, capped at the commute cost) and what is left |
 | `calcular_ferias` | Vacation pay with the 1/3 bonus, INSS/IRRF and the 10-day cash-out |
 | `calcular_fgts` | FGTS balance from gross salary and months worked |
 | `calcular_saque_aniversario_fgts` | FGTS birthday-withdrawal value, remaining balance and effective rate |
@@ -82,6 +86,8 @@ Every tool takes plain numbers in Brazilian reais and answers in Portuguese.
 | `calcular_quitar_dividas` | Months until a debt is paid off, total paid, interest and the minimum payment that makes the balance fall |
 | `calcular_pagar_minimo_cartao` | The cost of paying only the card minimum for 12 months: total paid, interest, remaining balance and time to halve it |
 | `calcular_juros_compostos` | Compound growth from an initial amount plus monthly contributions: final balance, total invested, interest and the month the balance reaches R$ 1 million |
+| `calcular_custo_carro` | Real monthly cost of owning a car: cash cost (fuel, insurance, IPVA, maintenance) separated from total cost with depreciation |
+| `calcular_alugar_ou_comprar_carro` | Rent vs. buy the same car over the same horizon: down payment, installments, annual costs and depreciation against the rent |
 
 ## 4. Notes for the agent
 
