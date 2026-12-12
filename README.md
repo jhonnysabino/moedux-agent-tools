@@ -107,12 +107,13 @@ O arquivo pronto para marketplaces de skills está no release: [moedux-financas-
 
 O cadastro cria 14 dias de teste gratuito, sem cartão: https://www.moedux.com/app/login?utm_source=github&utm_medium=repo&utm_campaign=agent-tools
 
-Depois do teste, o plano custa **R$ 19,90/mês** ou **R$ 99/ano** (Pague 5, ganhe 7), com a **Garantia de Paz Financeira**: 30 dias, devolução de 100% se não servir. O preço anual está travado até 31/12/2026: https://www.moedux.com/pricing?utm_source=github&utm_medium=repo&utm_campaign=offer
+Depois do teste, o plano custa **R$ 19,90/mês** ou **R$ 99/ano** (Pague 5, ganhe 7), com a **Garantia de Paz Financeira**: 30 dias, devolução de 100% se não servir. Consulte as condições atuais: https://www.moedux.com/pricing?utm_source=github&utm_medium=repo&utm_campaign=offer
 
 ## Guias de finanças pessoais
 
-Conteúdo gratuito e independente, mantido no gist canônico do projeto:
+Conteúdo e ferramentas gratuitos, sem cadastro, reunidos em páginas públicas e no gist canônico do projeto:
 
+- [Calculadora gratuita do 13º salário de 2026](https://www.moedux.com/calculadoras/decimo-terceiro?utm_source=github&utm_medium=repo&utm_campaign=13o-2026) — estime as parcelas líquidas sem cadastro; o [plano de 15 minutos para organizar a 2ª parcela até o próximo salário](https://gist.github.com/jhonnysabino/3f9bd8a63e09f7b8357d35e6d45b4d7a) ajuda a transformar o cálculo no próximo passo.
 - [Guia prático de controle financeiro com modelos CSV](https://gist.github.com/jhonnysabino/8e2a46d8947166f362cfaab7f3f7cee7#file-guia-controle-financeiro-md)
 - [Reserva de emergência: como montar e quanto guardar](https://gist.github.com/jhonnysabino/8e2a46d8947166f362cfaab7f3f7cee7#file-guia-reserva-emergencia-md)
 - [Comparativo de aplicativos de finanças pessoais](https://gist.github.com/jhonnysabino/8e2a46d8947166f362cfaab7f3f7cee7#file-guia-comparativo-apps-md)
