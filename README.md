@@ -4,6 +4,8 @@
 
 Este repositório reúne os artefatos que um agente de IA precisa para usar o Moedux sem adivinhar formato de campo nem permissão de API. É um espelho público e versionado do que o próprio app publica em `/developers`.
 
+**Organize a 2ª parcela do 13º até o próximo salário:** [calcule o valor líquido de 2026 sem cadastro](https://www.moedux.com/calculadoras/decimo-terceiro?utm_source=github&utm_medium=repo&utm_campaign=13o-2026) e use o [plano gratuito de 15 minutos](https://gist.github.com/jhonnysabino/3f9bd8a63e09f7b8357d35e6d45b4d7a) para dar destino ao dinheiro.
+
 ## Servidor MCP (registro oficial)
 
 O Moedux publica um servidor MCP remoto (Streamable HTTP) no **Registro Oficial de MCP**, sem cadastro nem chave de API:
@@ -113,7 +115,6 @@ Depois do teste, o plano custa **R$ 19,90/mês** ou **R$ 99/ano** (Pague 5, ganh
 
 Conteúdo e ferramentas gratuitos, sem cadastro, reunidos em páginas públicas e no gist canônico do projeto:
 
-- [Calculadora gratuita do 13º salário de 2026](https://www.moedux.com/calculadoras/decimo-terceiro?utm_source=github&utm_medium=repo&utm_campaign=13o-2026) — estime as parcelas líquidas sem cadastro; o [plano de 15 minutos para organizar a 2ª parcela até o próximo salário](https://gist.github.com/jhonnysabino/3f9bd8a63e09f7b8357d35e6d45b4d7a) ajuda a transformar o cálculo no próximo passo.
 - [Guia prático de controle financeiro com modelos CSV](https://gist.github.com/jhonnysabino/8e2a46d8947166f362cfaab7f3f7cee7#file-guia-controle-financeiro-md)
 - [Reserva de emergência: como montar e quanto guardar](https://gist.github.com/jhonnysabino/8e2a46d8947166f362cfaab7f3f7cee7#file-guia-reserva-emergencia-md)
 - [Comparativo de aplicativos de finanças pessoais](https://gist.github.com/jhonnysabino/8e2a46d8947166f362cfaab7f3f7cee7#file-guia-comparativo-apps-md)
