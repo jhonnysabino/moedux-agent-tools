@@ -119,6 +119,7 @@ Conteúdo e ferramentas gratuitos, sem cadastro, reunidos em páginas públicas 
 - [Reserva de emergência: como montar e quanto guardar](https://gist.github.com/jhonnysabino/8e2a46d8947166f362cfaab7f3f7cee7#file-guia-reserva-emergencia-md)
 - [Comparativo de aplicativos de finanças pessoais](https://gist.github.com/jhonnysabino/8e2a46d8947166f362cfaab7f3f7cee7#file-guia-comparativo-apps-md)
 - [Como organizar as contas e sair do vermelho](https://www.moedux.com/br/blog/organizar-contas-sair-do-vermelho?utm_source=github&utm_medium=repo&utm_campaign=leia-tambem) — diagnóstico em três passos, sem planilha.
+- [Ver um exemplo do Mar Vermelho antes de começar](https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=3000&utm_source=github&utm_medium=repo&utm_campaign=amostra-mar-vermelho-agent-tools) — resultado pronto, sem informar dados nem criar conta.
 - [Controle financeiro com IA](https://www.moedux.com/br/blog/controle-financeiro-com-ia?utm_source=github&utm_medium=repo&utm_campaign=leia-tambem) — como antecipar o Mar Vermelho com dados reais.
 - [Quanto guardar por mês](https://www.moedux.com/br/blog/quanto-guardar-por-mes?utm_source=github&utm_medium=repo&utm_campaign=leia-tambem) — a conta do fluxo antes da meta e o papel do Gasto Diário.
 - [Como calcular gastos mensais](https://www.moedux.com/br/blog/como-calcular-gastos-mensais?utm_source=github&utm_medium=repo&utm_campaign=leia-tambem) — separar Contas Fixas do gasto variável e chegar à variação mensal.
