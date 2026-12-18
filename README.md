@@ -6,6 +6,8 @@ Este repositório reúne os artefatos que um agente de IA precisa para usar o Mo
 
 **Organize a 2ª parcela do 13º até o próximo salário:** [calcule o valor líquido de 2026 sem cadastro](https://www.moedux.com/calculadoras/decimo-terceiro?utm_source=github&utm_medium=repo&utm_campaign=13o-2026) e use o [plano gratuito de 15 minutos](https://gist.github.com/jhonnysabino/3f9bd8a63e09f7b8357d35e6d45b4d7a) para dar destino ao dinheiro.
 
+**A parcela da CLT não caiu até 18/12/2026?** [Confira o roteiro com os próximos passos e os canais oficiais](https://gist.github.com/jhonnysabino/a1dff6c97d98f829556ce4437f3ce95f).
+
 ## Servidor MCP (registro oficial)
 
 O Moedux publica um servidor MCP remoto (Streamable HTTP) no **Registro Oficial de MCP**, sem cadastro nem chave de API:
