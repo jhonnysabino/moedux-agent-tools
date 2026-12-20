@@ -6,6 +6,8 @@ Este repositório reúne os artefatos que um agente de IA precisa para usar o Mo
 
 **Seu orçamento mensal fecha?** [Some renda, moradia, alimentação, transporte e outros gastos; veja o total, quanto sobra ou falta e o valor por dia — sem cadastro.](https://www.moedux.com/calculadoras/gastos-mensais?utm_source=github&utm_medium=repo&utm_campaign=orcamento-mensal-evergreen)
 
+**Prefere registrar os gastos no Excel?** [Baixe a planilha grátis com fórmulas para os totais e o saldo do mês — sem cadastro.](https://www.moedux.com/planilhas/controle-financeiro-pessoal?utm_source=github&utm_medium=repo&utm_campaign=controle-financeiro-2026)
+
 ## Servidor MCP (registro oficial)
 
 O Moedux publica um servidor MCP remoto (Streamable HTTP) no **Registro Oficial de MCP**, sem cadastro nem chave de API:
