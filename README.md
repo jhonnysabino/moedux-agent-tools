@@ -95,7 +95,7 @@ O binário aceita `diagnosis`, `transactions list|add|edit|remove`, `networth` e
 
 ## Skill das calculadoras (MCP, sem chave)
 
-[`SKILL.md`](https://www.moedux.com/static/skills/moedux-financas-br/SKILL.md) ensina um agente a responder perguntas de dinheiro do brasileiro com as 24 calculadoras públicas do servidor MCP `https://www.moedux.com/mcp` — rescisão, FGTS, 13º, férias, INSS, IRPF, seguro-desemprego, PIS/PASEP, salário líquido, horas extras, MEI, financiamento, empréstimo, consórcio, reserva, meta, gasto diário, rendimento, dívidas, cartão e Mar Vermelho. Não pede conta, API Key nem instalação.
+[`SKILL.md`](https://www.moedux.com/static/skills/moedux-financas-br/SKILL.md) ensina um agente a responder perguntas de dinheiro do brasileiro com as 37 ferramentas públicas do servidor MCP `https://www.moedux.com/mcp` — rescisão, FGTS, 13º, férias, INSS, IRPF, seguro-desemprego, PIS/PASEP, salário líquido, horas extras, MEI, financiamento, empréstimo, consórcio, reserva, meta, gasto diário, rendimento, dívidas, cartão e Mar Vermelho. Não pede conta, API Key nem instalação.
 
 Instalação em uma linha, no formato aberto de skills (Claude Code, Codex, Cursor, Gemini CLI, Hermes e compatíveis):
 
